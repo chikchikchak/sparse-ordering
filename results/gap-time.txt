@@ -1,0 +1,25 @@
+flops relative to AMD / ordering time relative to AMD
+
+  [0] dissect
+  [1] merged-fill
+  [2] metis
+
+                                      AMD      ms          [0]          [1]          [2]
+Andrews/Andrews                    5.8e11   165.7   0.07   1.5   0.38   1.5   0.08   3.9
+PARSEC/Si5H12                      4.8e11    62.3   0.25   2.1   0.54   4.2   0.28   3.3
+Um/2cubes_sphere                   3.0e11    94.0   0.21   2.4   0.47   1.2   0.20   7.5
+Cunningham/qa8fm                   6.3e10    51.7   0.24   2.7   0.61   1.2   0.23   7.6
+Lee/fem_filter                     4.4e10    61.1   0.20   2.9   0.47   1.2   0.21   8.5
+PARSEC/SiNa                        1.5e10    12.3   0.39   2.2   0.74   2.2   0.38   3.6
+PARSEC/SiH4                        1.1e10    10.2   0.41   2.4   0.74   2.6   0.40   3.9
+Ronis/xenon1                       1.1e10    14.8   0.42   1.9   0.62   1.0   0.40   7.7
+Pothen/onera_dual                   8.4e9    46.1   0.24   2.3   0.51   1.2   0.24   7.1
+AMD/G2_circuit                      5.0e9    59.3   0.30   2.1   0.63   1.2   0.34   6.5
+large (10), as is                                  0.264  2.45  0.582  1.61  0.279  6.30
+large (10), shuffled                               0.236  2.11  0.549  1.55  0.238  5.29
+all (10), as is                                    0.264  2.45  0.582  1.61  0.279  6.30
+all (10), shuffled                                 0.236  2.11  0.549  1.55  0.238  5.29
+
+real	2m24.909s
+user	0m0.015s
+sys	0m0.000s

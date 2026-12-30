@@ -1,0 +1,27 @@
+faer sparse Cholesky, 6 thread(s), 34 matrices
+Relative to AMD, lower is better; total = order + analyse + factorise + solve
+
+all (34 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00        26.79s
+dissect-threads        0.51       0.85        0.76..0.92    0.90        0.85..0.95    1.17        24.38s
+auto-threads           0.57       0.87        0.76..0.93    0.95        0.89..0.98    1.30        25.45s
+merged-fill            0.75       0.95        0.92..1.00    0.97        0.95..1.01    1.19        25.32s
+metis                  0.54       0.96        0.83..1.04    1.69        1.25..1.95    3.11        41.19s
+
+medium (15 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00         2.19s
+dissect-threads        0.60       0.89        0.87..0.94    0.93        0.90..0.97    1.07         2.07s
+auto-threads           0.71       0.92        0.89..0.95    0.98        0.96..0.99    1.10         2.16s
+merged-fill            0.81       0.98        0.95..1.02    1.01        0.99..1.04    1.19         2.22s
+metis                  0.63       1.06        1.05..1.08    1.98        1.63..2.35    3.11         4.15s
+
+large: above 5e9 (19 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00        24.59s
+dissect-threads        0.45       0.82        0.69..0.92    0.88        0.81..0.95    1.17        22.31s
+auto-threads           0.47       0.83        0.69..0.92    0.92        0.86..0.98    1.30        23.29s
+merged-fill            0.71       0.93        0.90..0.99    0.94        0.93..0.99    1.12        23.09s
+metis                  0.47       0.89        0.72..1.01    1.50        1.17..1.76    2.65        37.04s
+

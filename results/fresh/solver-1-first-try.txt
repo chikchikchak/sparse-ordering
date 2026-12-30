@@ -1,0 +1,8 @@
+Error: Gupta/gupta2 with amd
+
+Caused by:
+    wrong solution: residual 8.1e-9
+
+real	3m18.867s
+user	0m0.000s
+sys	0m0.030s

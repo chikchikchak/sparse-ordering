@@ -1,0 +1,38 @@
+[package]
+name = "ordbench"
+version = "0.1.0"
+edition = "2024"
+description = "Exact fill-in benchmark for sparse matrix orderings"
+publish = false
+
+[dependencies]
+amd = "0.2.2"         # line-by-line port of SuiteSparse AMD
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+csv = "1"
+feral-amf = "0.3.0"
+flate2 = "1"
+libloading = "0.9"
+metis-sys = { version = "0.3.2", features = ["vendored"] } # the original C METIS
+rayon = "1"
+sparse-ordering = { path = "library" }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+tar = "0.4"
+ureq = "3"
+
+[profile.release]
+debug = "line-tables-only"
+
+# Tests run the brute-force checkers, so optimise them but keep overflow checks.
+[profile.test]
+opt-level = 2
+
+# amd 0.2.2 has a debug_assert that itself underflows when nnz < n.
+[profile.dev.package.amd]
+debug-assertions = false
+[profile.test.package.amd]
+debug-assertions = false
+
+[workspace]
+members = ["library", "solver-timing", "solver-timing/dissect-v1"]

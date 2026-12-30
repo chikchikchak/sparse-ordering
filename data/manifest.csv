@@ -1,0 +1,177 @@
+split,group,name,family,category,kind,n,nnz,ref_amd_lnz,ref_amd_flops
+dev,AG-Monien,3elt,AG-Monien/3elt,mechanics,2D/3D problem,4720,27444,93892,3497180
+dev,AG-Monien,L-9,AG-Monien/l,mechanics,2D/3D problem,17983,71192,391646,29497760
+dev,AG-Monien,airfoil1,AG-Monien/airfoil,mechanics,2D/3D problem,4253,24578,75142,2100860
+dev,AG-Monien,big_dual,AG-Monien/big,mechanics,2D/3D problem,30269,89858,413704,17622060
+dev,AG-Monien,biplane-9,AG-Monien/biplane,mechanics,2D/3D problem,21701,84076,342013,14995165
+dev,AG-Monien,brack2,AG-Monien/brack,mechanics,2D/3D problem,62631,733118,7449068,3252190970
+dev,AG-Monien,diag,AG-Monien/diag,mechanics,2D/3D problem,2559,8184,12860,68814
+dev,AG-Monien,grid2_dual,AG-Monien/grid,mechanics,2D/3D problem,3136,12224,45074,1223124
+dev,AG-Monien,shock-9,AG-Monien/shock,mechanics,2D/3D problem,36476,142580,727402,52346576
+dev,AMD,G2_circuit,AMD/g,network,circuit simulation problem,150102,726674,10058740,5031945102
+dev,Alemdar,Alemdar,Alemdar/alemdar,mechanics,2D/3D problem,6245,42581,149205,9994411
+dev,Andrews,Andrews,Andrews/andrews,graph,computer graphics/vision problem,60000,760154,117039940,577074772816
+dev,Bai,pde2961,Bai/pde,mechanics,2D/3D problem,2961,14585,42520,1271702
+dev,Bai,qc2534,Bai/pde,physics-other,electromagnetics problem,2534,463360,444717,79933763
+dev,Bai,rdb3200l,Bai/pde,mechanics,computational fluid dynamics problem,3200,18880,76728,4294758
+dev,Bodendiek,CurlCurl_0,Bodendiek/curlcurl,mechanics,model reduction problem,11083,113343,1160115,277197401
+dev,Boeing,bcsstk37,Boeing/bcsstk,mechanics,structural problem,25503,1140977,2815563,546364861
+dev,Botonakis,thermomech_TK,Botonakis/fem,mechanics,thermal problem,102158,711558,3681339,478468111
+dev,Brunetiere,thermal,Brunetiere/thermal,mechanics,thermal problem,3456,66528,148707,8659593
+dev,Cannizzo,sts4098,Cannizzo/sts,mechanics,structural problem,4098,72356,138352,6995504
+dev,Cote,mplate,Cote/mplate,mechanics,acoustics problem,5962,142190,2017574,1334148128
+dev,Cunningham,k3plates,Cunningham/k,mechanics,acoustics problem,11107,378927,774049,81865011
+dev,Cunningham,qa8fm,Cunningham/k,mechanics,acoustics problem,66127,1660579,40460476,62667443316
+dev,DNVS,crplat2,DNVS/crplat,mechanics,structural problem,18010,960946,3010842,1004924742
+dev,DNVS,trdheim,DNVS/crplat,mechanics,structural problem,22098,1935324,1708287,164186849
+dev,Dehghani,light_in_tissue,Dehghani/light,physics-other,electromagnetics problem,29282,406084,1390043,199184045
+dev,FIDAP,ex11,FIDAP/ex,mechanics,computational fluid dynamics problem,16614,1096948,5704322,3009163962
+dev,Guettel,TEM27623,Guettel/tem,physics-other,electromagnetics problem,27623,439469,6358574,4024643054
+dev,HB,bcspwr10,Boeing/bcsstk,network,power network problem,5300,21842,27938,254324
+dev,HB,lshp2233,Boeing/bcsstk,mechanics,thermal problem,2233,15337,48363,1733761
+dev,Hamm,bcircuit,Hamm/bcircuit,network,circuit simulation problem,68902,375558,516620,6361838
+dev,JGD_SPG,EX3,JGD_SPG/ex,physics-other,combinatorial problem,2600,71760,2072357,2711025725
+dev,JGD_Trefethen,Trefethen_2000,JGD_Trefethen/trefethen,physics-other,combinatorial problem,2000,41906,850594,684418092
+dev,Lee,fem_filter,Botonakis/fem,physics-other,electromagnetics problem,74062,1731206,30376062,43666827308
+dev,Marini,eurqsa,Marini/eurqsa,optimization,economic problem,7245,46142,153155,12903719
+dev,MathWorks,Kuu,MathWorks/kuu,mechanics,structural problem,7102,340200,380084,32027300
+dev,MathWorks,Muu,MathWorks/kuu,mechanics,structural problem,7102,170134,187090,7532486
+dev,MaxPlanck,shallow_water2,MaxPlanck/shallow,mechanics,computational fluid dynamics problem,81920,327680,2357535,584702637
+dev,Mulvey,finan512,Mulvey/finan,optimization,economic problem,74752,596992,2837714,632659232
+dev,Norris,fv2,Norris/fv,mechanics,2D/3D problem,9801,87025,310926,21893300
+dev,PARSEC,Si5H12,PARSEC/benzene,physics-other,theoretical/quantum chemistry problem,19896,738598,78918573,476288039755
+dev,PARSEC,SiH4,PARSEC/benzene,physics-other,theoretical/quantum chemistry problem,5041,171903,5839407,10654425637
+dev,PARSEC,SiNa,PARSEC/benzene,physics-other,theoretical/quantum chemistry problem,5743,198787,7526576,15449670204
+dev,Pothen,barth4,Pothen/barth,mechanics,structural problem,6019,40965,113825,3627161
+dev,Pothen,onera_dual,Pothen/barth,mechanics,structural problem,85567,419201,10520808,8405616632
+dev,Pothen,shuttle_eddy,Pothen/barth,mechanics,structural problem,10429,103599,326936,17309130
+dev,Rajat,rajat08,Rajat/rajat,network,circuit simulation problem,19362,83443,235514,12465304
+dev,Rommes,M40PI_n1,Rommes/m,mechanics,eigenvalue/model reduction problem,2028,5007,5659,16135
+dev,Rommes,S40PI_n,Rommes/m,mechanics,eigenvalue/model reduction problem,2182,5341,6507,19469
+dev,Ronis,xenon1,Ronis/xenon,mechanics,materials problem,48600,1181120,13590236,10582451004
+dev,Rothberg,struct3,Rothberg/struct,mechanics,structural problem,53570,1173694,4945868,1002619928
+dev,Sandia,ASIC_100ks,Sandia/asic,network,circuit simulation problem,99190,578890,1868974,699583560
+dev,Schenk_IBMNA,c-35,Schenk_IBMNA/c,optimization,optimization problem,6537,62891,126841,8238759
+dev,TAMU_SmartGridCenter,ACTIVSg70K,TAMU_SmartGridCenter/activsg,network,power network problem,69999,238627,306440,5000698
+dev,TKK,cbuckle,Norris/fv,mechanics,structural problem,13681,676515,2354457,629330753
+dev,TKK,g3rmt3m3,Norris/fv,mechanics,structural problem,5357,207695,429359,52460321
+dev,UTEP,Dubcova2,UTEP/dubcova,mechanics,2D/3D problem,65025,1030225,2956869,473562745
+dev,Um,2cubes_sphere,Um/2cubes,physics-other,electromagnetics problem,101492,1647264,88679332,298432982470
+dev,VDOL,dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,optimization,optimal control problem,2871,32022,56011,1740895
+dev,VDOL,freeFlyingRobot_5,VDOL/dynamicsoaringproblem,optimization,optimal control problem,2878,24582,29566,438166
+dev,VDOL,lowThrust_7,VDOL/dynamicsoaringproblem,optimization,optimal control problem,17378,211561,339367,10025287
+holdout,ACUSIM,Pres_Poisson,ACUSIM/pres,mechanics,computational fluid dynamics problem,14822,715804,2507325,617372099
+holdout,AG-Monien,crack_dual,AG-Monien/crack,mechanics,2D/3D problem,20141,60086,256006,12047996
+holdout,AG-Monien,stufe-10,AG-Monien/stufe,mechanics,2D/3D problem,24010,92828,351475,12199287
+holdout,AG-Monien,ukerbe1,AG-Monien/ukerbe,mechanics,2D/3D problem,5981,15704,29454,252912
+holdout,AG-Monien,whitaker3_dual,AG-Monien/whitaker,mechanics,2D/3D problem,19190,57162,304008,16044842
+holdout,Andrianov,ex3sta1,Andrianov/ex,optimization,optimization problem,16782,678998,26433573,81677321057
+holdout,Andrianov,fxm4_6,Andrianov/ex,optimization,optimization problem,18892,497844,364975,13285741
+holdout,Andrianov,net75,Andrianov/ex,optimization,optimization problem,23120,1489200,21359951,56252155525
+holdout,CEMW,vfem,CEMW/vfem,physics-other,electromagnetics problem,93476,1434636,45901075,81204123725
+holdout,Chen,pkustk09,Chen/pkustk,mechanics,structural problem,33960,1583640,5345736,2002902992
+holdout,FEMLAB,poisson3Da,FEMLAB/poisson,mechanics,computational fluid dynamics problem,13514,352762,4182614,3148263946
+holdout,FEMLAB,waveguide3D,FEMLAB/poisson,physics-other,electromagnetics problem,21036,303468,2299528,562492198
+holdout,GHS_indef,a5esindl,GHS_indef/a,optimization,optimization problem,60008,255004,239987,1019771
+holdout,GHS_indef,blockqp1,GHS_indef/a,optimization,optimization problem,60012,640033,580068,6580510
+holdout,GHS_indef,stokes64,GHS_indef/a,mechanics,computational fluid dynamics problem,12546,140034,487299,43190757
+holdout,JGD_Homology,n3c6-b7,JGD_Homology/n,physics-other,combinatorial problem,6435,51480,4246625,7737361683
+holdout,Oberwolfach,flowmeter5,Oberwolfach/chipcool,mechanics,model reduction problem,9669,67391,295256,19581086
+holdout,Oberwolfach,t3dl,Oberwolfach/chipcool,mechanics,model reduction problem,20360,509866,11761002,16281827308
+holdout,Oberwolfach,windscreen,Oberwolfach/chipcool,mechanics,model reduction problem,22692,1482390,8698416,5451507488
+holdout,Okunbor,aft02,Okunbor/aft,mechanics,acoustics problem,8184,127762,300506,18613586
+holdout,Puri,ABACUS_shell_ud,Puri/abacus,mechanics,model reduction problem,23412,218484,988060,112538812
+holdout,QY,case39,QY/case,network,power network problem sequence,40216,1042160,2913459,431814141
+holdout,TSOPF,TSOPF_FS_b9_c1,QY/case,network,power network problem,2454,25032,33878,577644
+holdout,Wang,swang1,Wang/swang,physics-other,semiconductor device problem sequence,3169,20841,60493,1977589
+holdout,Wang,wang3,Wang/swang,physics-other,semiconductor device problem,26064,177168,5378945,4820729849
+holdout,Watson,chem_master1,Watson/chem,mechanics,2D/3D problem,40401,201201,1052209,111433859
+fresh,AG-Monien,wave,AG-Monien/wave,mechanics,2D/3D problem,156317,2118662,121844716,428565263198
+fresh,Andrianov,lpl1,Andrianov/ex,optimization,optimization problem,32460,328036,968227,159054287
+fresh,Andrianov,pf2177,Andrianov/ex,optimization,optimization problem,9728,725144,12293576,24032885008
+fresh,Boeing,crystk03,Boeing/bcsstk,mechanics,materials problem,24696,1751178,12803170,12306630186
+fresh,Boeing,pct20stif,Boeing/bcsstk,mechanics,structural problem,52329,2698463,10826976,7400817508
+fresh,Botonakis,FEM_3D_thermal2,Botonakis/fem,mechanics,thermal problem,147900,3489300,46622496,49395394290
+fresh,CEMW,tmt_sym,CEMW/vfem,physics-other,electromagnetics problem,726713,5080961,40988516,23840504014
+fresh,DNVS,tsyl201,DNVS/crplat,mechanics,structural problem,20685,2454957,6409887,3587198189
+fresh,Embree,ifiss_mat,Embree/ifiss,mechanics,computational fluid dynamics,96307,3599932,9501549,2006875945
+fresh,GHS_indef,ncvxqp7,GHS_indef/a,optimization,optimization problem,87500,574962,49157293,181141311289
+fresh,GHS_psdef,apache2,GHS_indef/a,mechanics,structural problem,715176,4817870,177279446,281505079824
+fresh,GHS_psdef,ramage02,GHS_indef/a,mechanics,computational fluid dynamics problem,16830,2866352,17785665,29119396131
+fresh,Gupta,gupta2,Gupta/gupta,optimization,optimization problem,62064,4248286,6058259,1636018891
+fresh,HB,bcsstk31,Boeing/bcsstk,mechanics,structural problem,35588,1181416,5568754,2909360834
+fresh,Koutsovasilis,F2,Koutsovasilis/f,mechanics,structural problem,71505,5294285,20756208,11681131638
+fresh,Lin,Lin,Lin/lin,mechanics,structural problem,256000,1766400,171531852,729218670482
+fresh,McRae,ecology1,McRae/ecology,mechanics,2D/3D problem,1000000,4996000,44674783,18187734807
+fresh,ND,nd3k,ND/nd,mechanics,2D/3D problem,9000,3279690,15894180,36706539618
+fresh,Oberwolfach,filter3D,Oberwolfach/chipcool,mechanics,model reduction problem,106437,2707179,29046310,21208977134
+fresh,Oberwolfach,gas_sensor,Oberwolfach/chipcool,mechanics,model reduction problem,66917,1703365,55993092,122874513010
+fresh,Oberwolfach,rail_79841,Oberwolfach/chipcool,mechanics,model reduction problem,79841,553921,1733147,144117587
+fresh,PARSEC,Na5,PARSEC/benzene,physics-other,theoretical/quantum chemistry problem,5832,305630,7735312,16126623270
+fresh,PARSEC,benzene,PARSEC/benzene,physics-other,theoretical/quantum chemistry problem,8219,242669,12897079,30376908095
+fresh,Pothen,pwt,Pothen/barth,mechanics,structural problem,36519,326107,1555833,162212129
+fresh,Pothen,skirt,Pothen/barth,mechanics,structural problem,12598,196520,480579,34107813
+fresh,Pothen,tandem_dual,Pothen/barth,mechanics,structural problem,94069,460493,11679587,8657601427
+fresh,Precima,analytics,Precima/analytics,physics-other,data analytics problem,303813,2006126,1648281,97856327
+fresh,Rothberg,3dtube,Rothberg/struct,mechanics,computational fluid dynamics problem,45330,3213618,27977041,36760061595
+fresh,Schmid,thermal1,Brunetiere/thermal,mechanics,thermal problem,82654,574458,2659592,292155100
+fresh,TKK,cyl6,Norris/fv,mechanics,structural problem,13681,714241,1617535,271633693
+fresh,TKK,t520,Norris/fv,mechanics,structural problem,5563,286341,547230,75958798
+fresh,TKK,tube2,Norris/fv,mechanics,structural problem,21498,897056,2251690,461443922
+fresh,Um,offshore,Um/2cubes,physics-other,electromagnetics problem,259789,4242673,158143888,455478790486
+fresh,VDOL,hangGlider_5,VDOL/dynamicsoaringproblem,optimization,optimal control problem,16011,155246,168452,2033324
+fresh,VDOL,kineticBatchReactor_3,VDOL/dynamicsoaringproblem,optimization,optimal control problem,5082,53219,81878,1871766
+fresh,VDOL,reorientation_3,VDOL/dynamicsoaringproblem,optimization,optimal control problem,2513,32166,45810,1288862
+fresh,Williams,cant,Williams/cant,mechanics,2D/3D problem,62451,4007383,28946396,21092512340
+fresh,Williams,consph,Williams/cant,mechanics,2D/3D problem,83334,6010480,131732488,567498042906
+fresh,Williams,cop20k_A,Williams/cant,mechanics,2D/3D problem,121192,2624331,30733291,32965228387
+fresh,Wissgott,parabolic_fem,Wissgott/parabolic,mechanics,computational fluid dynamics problem,525825,3674625,36132647,17110767471
+final,AG-Monien,netz4504,AG-Monien/netz,mechanics,2D/3D problem,1961,5156,9740,82536
+final,Andrianov,mip1,Andrianov/ex,optimization,optimization problem,66463,10352819,39133986,105071771758
+final,Bai,qh1484,Bai/pde,network,power network problem,1484,6110,5919,25609
+final,BenElechi,BenElechi1,BenElechi/benelechi,mechanics,2D/3D problem,245874,13150496,56601517,32763161381
+final,Boeing,bcsstm36,Boeing/bcsstk,mechanics,structural problem,23052,320606,835487,105754889
+final,DNVS,fcondp2,DNVS/crplat,mechanics,structural problem,201822,11294316,47258256,44618564686
+final,DNVS,halfb,DNVS/crplat,mechanics,structural problem,224617,12387821,62591821,82712885851
+final,DNVS,m_t1,DNVS/crplat,mechanics,structural problem,97578,9753570,32991606,24301021698
+final,DNVS,troll,DNVS/crplat,mechanics,structural problem,213453,11985111,91897326,164833412412
+final,GHS_indef,bmw3_2,GHS_indef/a,mechanics,structural problem,227362,11288630,50710917,47210076787
+final,GHS_indef,bratu3d,GHS_indef/a,mechanics,2D/3D problem,27792,173796,7006763,7585620753
+final,GHS_indef,c-55,GHS_indef/a,optimization,optimization problem,32780,403450,4586486,5355891846
+final,GHS_indef,cont-201,GHS_indef/a,optimization,optimization problem,80595,438795,3659115,826214115
+final,GHS_indef,copter2,GHS_indef/a,mechanics,computational fluid dynamics problem,55476,759952,13936659,12218911177
+final,GHS_indef,d_pretok,GHS_indef/a,mechanics,2D/3D problem,182730,1641672,20279503,14654134305
+final,GHS_indef,dawson5,GHS_indef/a,mechanics,structural problem,51537,1010777,4653901,1198873497
+final,GHS_indef,helm2d03,GHS_indef/a,mechanics,2D/3D problem,392257,2741935,28433335,14035931281
+final,GHS_indef,turon_m,GHS_indef/a,mechanics,2D/3D problem,189924,1690876,19292357,13423117903
+final,GHS_psdef,crankseg_1,GHS_indef/a,mechanics,structural problem,52804,10614210,38952604,47329768372
+final,GHS_psdef,cvxbqp1,GHS_indef/a,optimization,optimization problem,50000,349968,4241463,3370519189
+final,GHS_psdef,gridgena,GHS_indef/a,optimization,optimization problem,48962,512084,2752623,372226535
+final,GHS_psdef,jnlbrng1,GHS_indef/a,optimization,optimization problem,40000,199200,1081911,111966993
+final,GHS_psdef,minsurfo,GHS_indef/a,optimization,optimization problem,40806,203622,1086577,121682697
+final,GHS_psdef,pds10,GHS_indef/a,optimization,optimization problem,16558,149658,1605971,919821725
+final,GHS_psdef,srb1,GHS_indef/a,mechanics,structural problem,54924,2962152,9801174,3021049522
+final,HB,bcsstm12,Boeing/bcsstk,mechanics,structural problem,1473,19659,29270,791464
+final,HB,dwt_2680,Boeing/bcsstk,mechanics,structural problem,2680,25026,52498,1468524
+final,HB,jagmesh2,Boeing/bcsstk,mechanics,2D/3D problem,1009,6865,17931,468539
+final,HB,lock1074,Boeing/bcsstk,mechanics,structural problem,1074,51588,60693,4201859
+final,HB,plat1919,Boeing/bcsstk,mechanics,2D/3D problem,1919,32399,67262,3035360
+final,HB,sherman4,Boeing/bcsstk,mechanics,computational fluid dynamics problem,1104,3786,7599,135453
+final,HB,sstmodel,Boeing/bcsstk,mechanics,structural problem,3345,22749,36728,822156
+final,Hardesty,Hardesty1,Hardesty/hardesty,graph,computer graphics/vision problem,938905,12143314,130546681,120671896853
+final,Nasa,nasa2910,Boeing/bcsstk,mechanics,structural problem,2910,174296,202288,20605598
+final,Nasa,nasasrb,Boeing/bcsstk,mechanics,structural problem,54870,2677324,11953582,4782487888
+final,Oberwolfach,chipcool0,Oberwolfach/chipcool,mechanics,model reduction problem,20082,281150,6111848,4955696574
+final,Oberwolfach,gyro,Oberwolfach/chipcool,mechanics,model reduction problem,17361,1021159,1232355,122502225
+final,Oberwolfach,piston,Oberwolfach/chipcool,mechanics,model reduction problem,2025,100015,68442,2610330
+final,Pothen,commanche_dual,Pothen/barth,mechanics,structural problem,7920,31680,75492,1561192
+final,Rothberg,gearbox,Rothberg/struct,mechanics,structural problem,153746,9080404,48554746,47067278920
+final,Sandia,adder_trans_01,Sandia/asic,network,circuit simulation problem sequence,1814,14579,12437,104661
+final,Schenk_AFE,af_5_k101,Schenk_IBMNA/c,mechanics,structural problem,503625,17550675,121260075,106637417575
+final,Simon,olafu,Boeing/bcsstk,mechanics,structural problem,16146,1015156,3095636,1130625518
+final,Simon,raefsky3,Boeing/bcsstk,mechanics,computational fluid dynamics problem,21200,1488768,4177384,1413409016
+final,Simon,venkat01,Boeing/bcsstk,mechanics,computational fluid dynamics problem sequence,62424,1717792,5801036,1105755140
+final,TKK,engine,Norris/fv,mechanics,structural problem,143571,4706073,25268514,13146521474
+final,TKK,s4dkt3m2,Norris/fv,mechanics,structural problem,90449,3753461,18244931,9234669183
+final,VDOL,spaceShuttleEntry_3,VDOL/dynamicsoaringproblem,optimization,optimal control problem,1834,28757,38794,1142406
+final,VDOL,spaceStation_11,VDOL/dynamicsoaringproblem,optimization,optimal control problem,1364,18954,38581,1906281

@@ -1,0 +1,59 @@
+holdout split: 26 matrices from 17 families, 32 AMD shuffles each
+
+nnz(L) relative to AMD                 n   nnz(A) AMD nnz(L) shuffle   +-sd%    best   AMD ms  natural    metismerged-fill
+ACUSIM/Pres_Poisson                14822   715804    2507325   1.011    1.72   0.977     8.46    2.019    0.936    0.999
+AG-Monien/crack_dual               20141    60086     256006   0.997    0.87   0.980     8.19   35.544    0.940    0.920
+AG-Monien/stufe-10                 24010    92828     351475   1.065    1.22   1.043     8.62    7.572    1.032    0.914
+AG-Monien/ukerbe1                   5981    15704      29454   1.012    0.43   1.004     1.05   12.383    1.146    1.008
+AG-Monien/whitaker3_dual           19190    57162     304008   0.966    1.02   0.945     7.31   23.561    0.960    0.955
+Andrianov/ex3sta1                  16782   678998   26433573   0.924    5.84   0.810    17.40    1.056    0.285    0.570
+Andrianov/fxm4_6                   18892   497844     364975   1.000    0.11   0.998     4.85   25.438    1.197    1.060
+Andrianov/net75                    23120  1489200   21359951   1.000    0.00   1.000  1393.03    2.692    0.761    0.843
+CEMW/vfem                          93476  1434636   45901075   1.041    3.19   0.978   109.29    3.552    0.503    0.820
+Chen/pkustk09                      33960  1583640    5345736   1.009    1.37   0.988     9.20    0.915    0.858    0.941
+FEMLAB/poisson3Da                  13514   352762    4182614   0.975    3.64   0.922    15.57   19.859    0.641    0.753
+FEMLAB/waveguide3D                 21036   303468    2299528   1.048    3.12   0.998    15.58   41.006    0.854    0.853
+GHS_indef/a5esindl                 60008   255004     239987   0.997    0.09   0.995     7.29  469.994    0.958    1.000
+GHS_indef/blockqp1                 60012   640033     580068   1.104    0.09   1.101     3.60  345.425    1.310    1.000
+GHS_indef/stokes64                 12546   140034     487299   1.164    1.52   1.129     3.61   54.439    0.977    0.960
+JGD_Homology/n3c6-b7                6435    51480    4246625   1.332    1.03   1.307    17.58    1.017    1.039    0.980
+Oberwolfach/flowmeter5              9669    67391     295256   0.993    1.63   0.966     4.50    2.019    0.918    0.918
+Oberwolfach/t3dl                   20360   509866   11761002   0.973    3.46   0.899    20.16    1.253    0.421    0.759
+Oberwolfach/windscreen             22692  1482390    8698416   0.896    2.24   0.850    10.78   11.574    0.638    0.860
+Okunbor/aft02                       8184   127762     300506   1.126    1.39   1.102     1.94    2.864    1.064    1.061
+Puri/ABACUS_shell_ud               23412   218484     988060   1.015    1.37   0.988     9.72    2.844    0.830    0.913
+QY/case39                          40216  1042160    2913459   0.984    0.56   0.975    35.28  138.730    0.545    1.119
+TSOPF/TSOPF_FS_b9_c1                2454    25032      33878   1.011    1.26   0.992     1.11   44.387    1.092    1.092
+Wang/swang1                         3169    20841      60493   1.028    1.30   0.997     0.96    2.818    1.045    0.963
+Wang/wang3                         26064   177168    5378945   1.221    3.25   1.164    16.30    4.215    0.723    0.812
+Watson/chem_master1                40401   201201    1052209   1.092    1.01   1.067    18.71    7.718    0.940    0.846
+
+Geometric means relative to AMD (lower is better), 95% interval over families
+
+                              nnz(L)               95%   flops               95%     time
+amd                            1.000      1.000..1.000   1.000      1.000..1.000    1.00x
+amd on shuffled input          1.034      1.001..1.075   1.054      0.989..1.136    2.38x
+best of amd + 1 shuffles       0.987      0.978..0.997   0.966      0.944..0.988    3.47x
+best of amd + 2 shuffles       0.983      0.971..0.995   0.954      0.927..0.982    5.86x
+best of amd + 4 shuffles       0.980      0.965..0.994   0.943      0.911..0.977   10.63x
+best of amd + 8 shuffles       0.976      0.960..0.993   0.933      0.897..0.972   20.16x
+best of amd + 16 shuffles      0.973      0.955..0.991   0.925      0.884..0.968   39.21x
+best of amd + 32 shuffles      0.970      0.951..0.990   0.916      0.872..0.963   77.31x
+natural                        9.622     4.097..25.201  64.974    9.793..586.356    0.00x
+metis                          0.827      0.739..0.938   0.633      0.512..0.806    7.55x
+merged-fill                    0.912      0.865..0.967   0.799      0.713..0.903    1.35x
+
+Relative to the best of AMD and as many shuffles as fit in the same time
+(below 1 = better than luck)
+
+metis             nnz(L)     0.843   95% 0.760..0.947   better on 17 of 26
+metis             flops      0.667   95% 0.551..0.827   better on 20 of 26
+                  had time for more than 32 shuffles on 0 matrices (capped there)
+merged-fill       nnz(L)     0.912   95% 0.865..0.967   better on 19 of 26
+merged-fill       flops      0.799   95% 0.713..0.903   better on 20 of 26
+                  had time for more than 32 shuffles on 0 matrices (capped there)
+
+Noise floor: the whole-benchmark score of plain AMD, one shuffle seed at a time
+
+nnz(L)  1.0339 +- 0.0036   range 1.0246..1.0414
+flops   1.0528 +- 0.0091   range 1.0283..1.0737

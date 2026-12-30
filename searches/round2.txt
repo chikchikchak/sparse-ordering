@@ -1,0 +1,29 @@
+# Round 2: around the winner of round 1, plus the remaining terms.
+per=0.75
+per=0.6
+per=0.67
+per=0.7
+per=0.8
+per=0.85
+per=0.9
+joined=1.05 per=0.75
+joined=1.1 per=0.75
+joined=0.97 per=0.75
+linear=0.5 per=0.75
+linear=1 per=0.75
+linear=2 per=0.75
+linear=5 per=0.75
+linear=-0.5 per=0.75
+linear=-1 per=0.75
+size=0.1 per=0.75
+size=0.25 per=0.75
+size=0.5 per=0.75
+size=-0.1 per=0.75
+size=-0.25 per=0.75
+size=-0.5 per=0.75
+size=0.25 per=1
+size=0.5 per=1
+size=-0.25 per=0.5
+rcm=1 per=0.75
+oldest=1 per=0.75
+merge=0 per=0.75

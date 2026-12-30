@@ -1,0 +1,9 @@
+61 matrices; ratios to stock AMD on the same input, lower is better
+[95% interval over families], number of matrices improved
+
+original numbering                              nnz(L)                             flops
+merged-fill            0.906 [0.872, 0.933]  51 better     0.781 [0.718, 0.835]  52 better   worst 1.17 (VDOL/freeFlyingRobot_5)
+
+shuffled, mean of 4                             nnz(L)                             flops
+merged-fill            0.891 [0.850, 0.923]  54 better     0.750 [0.667, 0.818]  55 better   worst 1.18 (VDOL/freeFlyingRobot_5)
+

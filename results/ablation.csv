@@ -1,0 +1,367 @@
+rule,matrix,family,flops,nnz_l,shuffled_flops
+per=0.75,AG-Monien/3elt,AG-Monien/3elt,0.74000,0.91146,0.82691
+per=0.75,AG-Monien/L-9,AG-Monien/l,0.75413,0.88995,0.84241
+per=0.75,AG-Monien/airfoil1,AG-Monien/airfoil,0.85803,0.94536,0.83661
+per=0.75,AG-Monien/big_dual,AG-Monien/big,0.85008,0.95864,0.86182
+per=0.75,AG-Monien/biplane-9,AG-Monien/biplane,0.93734,0.98009,0.82969
+per=0.75,AG-Monien/brack2,AG-Monien/brack,0.58597,0.79724,0.68597
+per=0.75,AG-Monien/diag,AG-Monien/diag,1.02819,1.01135,1.02872
+per=0.75,AG-Monien/grid2_dual,AG-Monien/grid,0.81008,0.93005,0.87845
+per=0.75,AG-Monien/shock-9,AG-Monien/shock,0.86275,0.95594,0.82084
+per=0.75,AMD/G2_circuit,AMD/g,0.56301,0.77876,0.65663
+per=0.75,Alemdar/Alemdar,Alemdar/alemdar,0.87441,0.95774,0.76094
+per=0.75,Andrews/Andrews,Andrews/andrews,0.42354,0.63501,0.32256
+per=0.75,Bai/pde2961,Bai/pde,0.92608,0.95981,0.86208
+per=0.75,Bai/qc2534,Bai/pde,1.00000,1.00000,0.99199
+per=0.75,Bai/rdb3200l,Bai/pde,0.75598,0.93700,0.87264
+per=0.75,Bodendiek/CurlCurl_0,Bodendiek/curlcurl,0.67173,0.83030,0.62731
+per=0.75,Boeing/bcsstk37,Boeing/bcsstk,0.84636,0.95350,0.85092
+per=0.75,Botonakis/thermomech_TK,Botonakis/fem,0.75074,0.89118,0.77351
+per=0.75,Brunetiere/thermal,Brunetiere/thermal,1.09728,1.09521,1.06993
+per=0.75,Cannizzo/sts4098,Cannizzo/sts,0.95089,0.98493,0.90449
+per=0.75,Cote/mplate,Cote/mplate,0.54367,0.75041,0.47460
+per=0.75,Cunningham/k3plates,Cunningham/k,0.84883,0.95028,0.85774
+per=0.75,Cunningham/qa8fm,Cunningham/k,0.62306,0.77297,0.57378
+per=0.75,DNVS/crplat2,DNVS/crplat,0.58946,0.85909,0.65426
+per=0.75,DNVS/trdheim,DNVS/crplat,1.03955,1.03677,0.99323
+per=0.75,Dehghani/light_in_tissue,Dehghani/light,0.96407,0.97431,0.87236
+per=0.75,FIDAP/ex11,FIDAP/ex,0.75146,0.91820,0.73072
+per=0.75,Guettel/TEM27623,Guettel/tem,0.60900,0.79868,0.55669
+per=0.75,HB/bcspwr10,Boeing/bcsstk,0.95041,0.98865,0.94057
+per=0.75,HB/lshp2233,Boeing/bcsstk,0.91393,0.96983,0.91687
+per=0.75,Hamm/bcircuit,Hamm/bcircuit,0.92203,0.98509,0.92745
+per=0.75,JGD_SPG/EX3,JGD_SPG/ex,0.98345,0.99435,0.96789
+per=0.75,JGD_Trefethen/Trefethen_2000,JGD_Trefethen/trefethen,0.87339,0.95511,0.85208
+per=0.75,Lee/fem_filter,Botonakis/fem,0.53002,0.73961,0.46688
+per=0.75,Marini/eurqsa,Marini/eurqsa,0.99832,1.00416,1.08496
+per=0.75,MathWorks/Kuu,MathWorks/kuu,0.97784,0.99265,0.92043
+per=0.75,MathWorks/Muu,MathWorks/kuu,1.01645,1.00149,0.90825
+per=0.75,MaxPlanck/shallow_water2,MaxPlanck/shallow,0.88772,0.94564,0.80973
+per=0.75,Mulvey/finan512,Mulvey/finan,0.23707,0.60710,0.08016
+per=0.75,Norris/fv2,Norris/fv,1.00663,1.02145,0.86250
+per=0.75,PARSEC/Si5H12,PARSEC/benzene,0.50199,0.72363,0.52136
+per=0.75,PARSEC/SiH4,PARSEC/benzene,0.74010,0.87875,0.75234
+per=0.75,PARSEC/SiNa,PARSEC/benzene,0.72707,0.86879,0.75341
+per=0.75,Pothen/barth4,Pothen/barth,0.88145,0.95060,0.83058
+per=0.75,Pothen/onera_dual,Pothen/barth,0.58145,0.76910,0.50038
+per=0.75,Pothen/shuttle_eddy,Pothen/barth,0.89744,0.95658,0.79021
+per=0.75,Rajat/rajat08,Rajat/rajat,0.85949,0.95109,0.78996
+per=0.75,Rommes/M40PI_n1,Rommes/m,1.00000,1.00000,1.00000
+per=0.75,Rommes/S40PI_n,Rommes/m,1.00000,1.00000,1.00000
+per=0.75,Ronis/xenon1,Ronis/xenon,0.78596,0.85021,0.55642
+per=0.75,Rothberg/struct3,Rothberg/struct,0.93766,0.97396,0.87910
+per=0.75,Sandia/ASIC_100ks,Sandia/asic,0.42677,0.77130,0.49691
+per=0.75,Schenk_IBMNA/c-35,Schenk_IBMNA/c,0.77477,0.92876,0.79955
+per=0.75,TAMU_SmartGridCenter/ACTIVSg70K,TAMU_SmartGridCenter/activsg,0.88307,0.98010,0.84804
+per=0.75,TKK/cbuckle,Norris/fv,0.68680,0.86919,0.65187
+per=0.75,TKK/g3rmt3m3,Norris/fv,0.93075,0.97334,0.91595
+per=0.75,UTEP/Dubcova2,UTEP/dubcova,0.75768,0.90477,0.85034
+per=0.75,Um/2cubes_sphere,Um/2cubes,0.45782,0.67145,0.49475
+per=0.75,VDOL/dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,0.75057,0.89452,0.76848
+per=0.75,VDOL/freeFlyingRobot_5,VDOL/dynamicsoaringproblem,1.16924,1.06091,1.18078
+per=0.75,VDOL/lowThrust_7,VDOL/dynamicsoaringproblem,0.99647,0.99842,0.99744
+all=0 per=0.75,AG-Monien/3elt,AG-Monien/3elt,0.73751,0.92045,0.82974
+all=0 per=0.75,AG-Monien/L-9,AG-Monien/l,1.01429,1.02831,0.87755
+all=0 per=0.75,AG-Monien/airfoil1,AG-Monien/airfoil,0.91001,0.97079,0.86678
+all=0 per=0.75,AG-Monien/big_dual,AG-Monien/big,0.85551,0.96595,0.90733
+all=0 per=0.75,AG-Monien/biplane-9,AG-Monien/biplane,0.98158,0.99725,0.86628
+all=0 per=0.75,AG-Monien/brack2,AG-Monien/brack,0.64909,0.82821,0.74552
+all=0 per=0.75,AG-Monien/diag,AG-Monien/diag,1.01770,1.00824,1.03183
+all=0 per=0.75,AG-Monien/grid2_dual,AG-Monien/grid,0.87258,0.95962,0.90310
+all=0 per=0.75,AG-Monien/shock-9,AG-Monien/shock,0.84896,0.96000,0.85318
+all=0 per=0.75,AMD/G2_circuit,AMD/g,0.59406,0.80416,0.69049
+all=0 per=0.75,Alemdar/Alemdar,Alemdar/alemdar,0.85779,0.93795,0.81752
+all=0 per=0.75,Andrews/Andrews,Andrews/andrews,0.42316,0.64184,0.37438
+all=0 per=0.75,Bai/pde2961,Bai/pde,0.93109,0.97491,0.89453
+all=0 per=0.75,Bai/qc2534,Bai/pde,1.00000,1.00000,0.99199
+all=0 per=0.75,Bai/rdb3200l,Bai/pde,0.75573,0.92954,0.90666
+all=0 per=0.75,Bodendiek/CurlCurl_0,Bodendiek/curlcurl,0.67066,0.84557,0.67481
+all=0 per=0.75,Boeing/bcsstk37,Boeing/bcsstk,0.88274,0.96186,0.85450
+all=0 per=0.75,Botonakis/thermomech_TK,Botonakis/fem,0.80980,0.91892,0.80336
+all=0 per=0.75,Brunetiere/thermal,Brunetiere/thermal,0.95898,1.01329,1.05480
+all=0 per=0.75,Cannizzo/sts4098,Cannizzo/sts,0.85298,0.94505,0.84173
+all=0 per=0.75,Cote/mplate,Cote/mplate,0.64277,0.83064,0.53251
+all=0 per=0.75,Cunningham/k3plates,Cunningham/k,0.86726,0.95719,0.88252
+all=0 per=0.75,Cunningham/qa8fm,Cunningham/k,0.67015,0.80878,0.58705
+all=0 per=0.75,DNVS/crplat2,DNVS/crplat,0.66026,0.88811,0.67427
+all=0 per=0.75,DNVS/trdheim,DNVS/crplat,1.01295,1.01066,0.93932
+all=0 per=0.75,Dehghani/light_in_tissue,Dehghani/light,1.02927,1.00098,0.86637
+all=0 per=0.75,FIDAP/ex11,FIDAP/ex,0.63864,0.83983,0.65778
+all=0 per=0.75,Guettel/TEM27623,Guettel/tem,0.57090,0.78638,0.55945
+all=0 per=0.75,HB/bcspwr10,Boeing/bcsstk,0.93776,0.98869,0.91812
+all=0 per=0.75,HB/lshp2233,Boeing/bcsstk,0.92277,0.97659,0.90048
+all=0 per=0.75,Hamm/bcircuit,Hamm/bcircuit,0.93141,0.98358,0.94798
+all=0 per=0.75,JGD_SPG/EX3,JGD_SPG/ex,0.93996,0.97837,0.95076
+all=0 per=0.75,JGD_Trefethen/Trefethen_2000,JGD_Trefethen/trefethen,0.88521,0.96190,0.84950
+all=0 per=0.75,Lee/fem_filter,Botonakis/fem,0.56628,0.76474,0.52265
+all=0 per=0.75,Marini/eurqsa,Marini/eurqsa,0.98292,1.00037,1.04152
+all=0 per=0.75,MathWorks/Kuu,MathWorks/kuu,1.02247,1.00689,0.94825
+all=0 per=0.75,MathWorks/Muu,MathWorks/kuu,0.93984,0.98434,0.93809
+all=0 per=0.75,MaxPlanck/shallow_water2,MaxPlanck/shallow,0.87952,0.96813,0.85872
+all=0 per=0.75,Mulvey/finan512,Mulvey/finan,0.52313,0.78692,0.08937
+all=0 per=0.75,Norris/fv2,Norris/fv,0.92213,0.98009,0.91697
+all=0 per=0.75,PARSEC/Si5H12,PARSEC/benzene,0.59921,0.80303,0.58462
+all=0 per=0.75,PARSEC/SiH4,PARSEC/benzene,0.75448,0.88791,0.78701
+all=0 per=0.75,PARSEC/SiNa,PARSEC/benzene,0.71878,0.86687,0.76544
+all=0 per=0.75,Pothen/barth4,Pothen/barth,0.90805,0.96288,0.85895
+all=0 per=0.75,Pothen/onera_dual,Pothen/barth,0.59984,0.79275,0.49199
+all=0 per=0.75,Pothen/shuttle_eddy,Pothen/barth,0.96887,0.97871,0.82515
+all=0 per=0.75,Rajat/rajat08,Rajat/rajat,0.98740,0.98139,0.79419
+all=0 per=0.75,Rommes/M40PI_n1,Rommes/m,1.00000,1.00000,1.00000
+all=0 per=0.75,Rommes/S40PI_n,Rommes/m,1.00000,1.00000,1.00000
+all=0 per=0.75,Ronis/xenon1,Ronis/xenon,0.86579,0.89254,0.58747
+all=0 per=0.75,Rothberg/struct3,Rothberg/struct,0.93536,0.96275,0.90381
+all=0 per=0.75,Sandia/ASIC_100ks,Sandia/asic,0.45104,0.78316,0.52922
+all=0 per=0.75,Schenk_IBMNA/c-35,Schenk_IBMNA/c,0.80209,0.94022,0.81713
+all=0 per=0.75,TAMU_SmartGridCenter/ACTIVSg70K,TAMU_SmartGridCenter/activsg,0.88013,0.98247,0.90646
+all=0 per=0.75,TKK/cbuckle,Norris/fv,0.71278,0.85452,0.66693
+all=0 per=0.75,TKK/g3rmt3m3,Norris/fv,0.95046,0.98663,0.89384
+all=0 per=0.75,UTEP/Dubcova2,UTEP/dubcova,0.86550,0.94577,0.87616
+all=0 per=0.75,Um/2cubes_sphere,Um/2cubes,0.45849,0.67829,0.50723
+all=0 per=0.75,VDOL/dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,0.72770,0.88592,0.69473
+all=0 per=0.75,VDOL/freeFlyingRobot_5,VDOL/dynamicsoaringproblem,1.12644,1.04485,1.14883
+all=0 per=0.75,VDOL/lowThrust_7,VDOL/dynamicsoaringproblem,1.00000,1.00000,1.00000
+(default),AG-Monien/3elt,AG-Monien/3elt,0.70205,0.90993,0.81119
+(default),AG-Monien/L-9,AG-Monien/l,0.73167,0.88401,0.84687
+(default),AG-Monien/airfoil1,AG-Monien/airfoil,0.85421,0.95241,0.82443
+(default),AG-Monien/big_dual,AG-Monien/big,0.86326,0.96830,0.89762
+(default),AG-Monien/biplane-9,AG-Monien/biplane,0.96443,1.00223,0.84659
+(default),AG-Monien/brack2,AG-Monien/brack,0.62657,0.82560,0.68757
+(default),AG-Monien/diag,AG-Monien/diag,1.09020,1.03040,1.03887
+(default),AG-Monien/grid2_dual,AG-Monien/grid,0.73308,0.91179,0.95340
+(default),AG-Monien/shock-9,AG-Monien/shock,0.86458,0.97331,0.82348
+(default),AMD/G2_circuit,AMD/g,0.48237,0.75412,0.64243
+(default),Alemdar/Alemdar,Alemdar/alemdar,0.86124,0.95782,0.78420
+(default),Andrews/Andrews,Andrews/andrews,0.45203,0.66323,0.32221
+(default),Bai/pde2961,Bai/pde,0.88555,0.95821,0.88232
+(default),Bai/qc2534,Bai/pde,1.00000,1.00000,1.00429
+(default),Bai/rdb3200l,Bai/pde,1.06647,1.11538,0.92483
+(default),Bodendiek/CurlCurl_0,Bodendiek/curlcurl,0.67322,0.86115,0.61728
+(default),Boeing/bcsstk37,Boeing/bcsstk,0.95209,1.01092,0.94608
+(default),Botonakis/thermomech_TK,Botonakis/fem,0.73636,0.88952,0.77402
+(default),Brunetiere/thermal,Brunetiere/thermal,1.15543,1.14770,1.33078
+(default),Cannizzo/sts4098,Cannizzo/sts,1.07256,1.03861,0.97338
+(default),Cote/mplate,Cote/mplate,0.50640,0.73535,0.50917
+(default),Cunningham/k3plates,Cunningham/k,0.84468,0.95431,0.87471
+(default),Cunningham/qa8fm,Cunningham/k,0.72883,0.82580,0.54804
+(default),DNVS/crplat2,DNVS/crplat,0.57781,0.85957,0.67484
+(default),DNVS/trdheim,DNVS/crplat,1.13274,1.07496,1.07442
+(default),Dehghani/light_in_tissue,Dehghani/light,0.90034,0.96346,0.84318
+(default),FIDAP/ex11,FIDAP/ex,0.96907,1.03889,0.84715
+(default),Guettel/TEM27623,Guettel/tem,0.61831,0.80269,0.52090
+(default),HB/bcspwr10,Boeing/bcsstk,0.95715,0.99066,0.95755
+(default),HB/lshp2233,Boeing/bcsstk,0.94563,0.98257,0.90259
+(default),Hamm/bcircuit,Hamm/bcircuit,0.94763,0.99230,0.98329
+(default),JGD_SPG/EX3,JGD_SPG/ex,0.97315,0.99082,0.95911
+(default),JGD_Trefethen/Trefethen_2000,JGD_Trefethen/trefethen,0.89505,0.96450,0.83153
+(default),Lee/fem_filter,Botonakis/fem,0.50350,0.72533,0.45783
+(default),Marini/eurqsa,Marini/eurqsa,1.00231,1.00836,1.20056
+(default),MathWorks/Kuu,MathWorks/kuu,0.95584,0.98811,0.92667
+(default),MathWorks/Muu,MathWorks/kuu,0.97761,0.99337,0.90912
+(default),MaxPlanck/shallow_water2,MaxPlanck/shallow,0.82647,0.93569,0.81894
+(default),Mulvey/finan512,Mulvey/finan,0.56478,0.80945,0.09241
+(default),Norris/fv2,Norris/fv,0.85240,0.95724,0.86565
+(default),PARSEC/Si5H12,PARSEC/benzene,0.52848,0.75690,0.53253
+(default),PARSEC/SiH4,PARSEC/benzene,0.73722,0.87781,0.74585
+(default),PARSEC/SiNa,PARSEC/benzene,0.68061,0.84817,0.73007
+(default),Pothen/barth4,Pothen/barth,0.86204,0.94689,0.84106
+(default),Pothen/onera_dual,Pothen/barth,0.56573,0.76631,0.46149
+(default),Pothen/shuttle_eddy,Pothen/barth,1.04326,1.00530,0.82549
+(default),Rajat/rajat08,Rajat/rajat,1.03105,0.99840,0.81401
+(default),Rommes/M40PI_n1,Rommes/m,1.00000,1.00000,1.00000
+(default),Rommes/S40PI_n,Rommes/m,1.00000,1.00000,1.00000
+(default),Ronis/xenon1,Ronis/xenon,1.23327,1.02657,0.57513
+(default),Rothberg/struct3,Rothberg/struct,0.99107,1.01809,0.86152
+(default),Sandia/ASIC_100ks,Sandia/asic,0.44058,0.77985,0.54278
+(default),Schenk_IBMNA/c-35,Schenk_IBMNA/c,0.77878,0.93607,0.79148
+(default),TAMU_SmartGridCenter/ACTIVSg70K,TAMU_SmartGridCenter/activsg,0.85775,0.97757,0.90462
+(default),TKK/cbuckle,Norris/fv,0.90699,0.97847,0.86305
+(default),TKK/g3rmt3m3,Norris/fv,0.94385,0.99101,0.91928
+(default),UTEP/Dubcova2,UTEP/dubcova,0.98212,0.97547,0.81222
+(default),Um/2cubes_sphere,Um/2cubes,0.43768,0.66469,0.45444
+(default),VDOL/dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,0.81254,0.91803,0.74899
+(default),VDOL/freeFlyingRobot_5,VDOL/dynamicsoaringproblem,1.16120,1.05963,1.21732
+(default),VDOL/lowThrust_7,VDOL/dynamicsoaringproblem,0.99701,0.99860,0.99745
+all=0,AG-Monien/3elt,AG-Monien/3elt,0.72767,0.92197,0.81815
+all=0,AG-Monien/L-9,AG-Monien/l,0.72541,0.89500,0.87498
+all=0,AG-Monien/airfoil1,AG-Monien/airfoil,0.86245,0.96107,0.84135
+all=0,AG-Monien/big_dual,AG-Monien/big,0.87886,0.98072,0.90423
+all=0,AG-Monien/biplane-9,AG-Monien/biplane,0.97900,1.00408,0.88156
+all=0,AG-Monien/brack2,AG-Monien/brack,0.67330,0.85228,0.71484
+all=0,AG-Monien/diag,AG-Monien/diag,1.01792,1.00832,1.04092
+all=0,AG-Monien/grid2_dual,AG-Monien/grid,0.80530,0.95017,0.93224
+all=0,AG-Monien/shock-9,AG-Monien/shock,0.83689,0.96403,0.84432
+all=0,AMD/G2_circuit,AMD/g,0.59931,0.81598,0.64972
+all=0,Alemdar/Alemdar,Alemdar/alemdar,0.84219,0.93815,0.73694
+all=0,Andrews/Andrews,Andrews/andrews,0.42644,0.65074,0.32874
+all=0,Bai/pde2961,Bai/pde,0.89149,0.97265,0.92383
+all=0,Bai/qc2534,Bai/pde,1.00000,1.00000,1.00429
+all=0,Bai/rdb3200l,Bai/pde,1.09533,1.11946,0.92361
+all=0,Bodendiek/CurlCurl_0,Bodendiek/curlcurl,0.63801,0.84394,0.63313
+all=0,Boeing/bcsstk37,Boeing/bcsstk,0.86566,0.96142,0.86797
+all=0,Botonakis/thermomech_TK,Botonakis/fem,0.77437,0.91295,0.82488
+all=0,Brunetiere/thermal,Brunetiere/thermal,1.57290,1.26402,1.12320
+all=0,Cannizzo/sts4098,Cannizzo/sts,1.00377,1.01473,0.97585
+all=0,Cote/mplate,Cote/mplate,0.62517,0.83382,0.52684
+all=0,Cunningham/k3plates,Cunningham/k,0.87016,0.96317,0.88057
+all=0,Cunningham/qa8fm,Cunningham/k,0.75346,0.84684,0.56950
+all=0,DNVS/crplat2,DNVS/crplat,0.66034,0.88720,0.70856
+all=0,DNVS/trdheim,DNVS/crplat,1.08105,1.04261,0.99604
+all=0,Dehghani/light_in_tissue,Dehghani/light,0.91350,0.97637,0.87998
+all=0,FIDAP/ex11,FIDAP/ex,0.92874,0.98657,0.70313
+all=0,Guettel/TEM27623,Guettel/tem,0.61916,0.81453,0.54335
+all=0,HB/bcspwr10,Boeing/bcsstk,0.95757,0.99334,0.96846
+all=0,HB/lshp2233,Boeing/bcsstk,0.94442,0.99423,0.91427
+all=0,Hamm/bcircuit,Hamm/bcircuit,0.96302,0.99053,0.99660
+all=0,JGD_SPG/EX3,JGD_SPG/ex,0.94772,0.98255,0.94894
+all=0,JGD_Trefethen/Trefethen_2000,JGD_Trefethen/trefethen,0.87163,0.95562,0.84337
+all=0,Lee/fem_filter,Botonakis/fem,0.47391,0.71542,0.46840
+all=0,Marini/eurqsa,Marini/eurqsa,1.09502,1.02991,1.09119
+all=0,MathWorks/Kuu,MathWorks/kuu,0.94799,0.99738,0.96287
+all=0,MathWorks/Muu,MathWorks/kuu,1.04483,1.01730,0.93060
+all=0,MaxPlanck/shallow_water2,MaxPlanck/shallow,0.86517,0.96257,0.84831
+all=0,Mulvey/finan512,Mulvey/finan,0.56110,0.80375,0.09120
+all=0,Norris/fv2,Norris/fv,0.86580,0.96403,0.90043
+all=0,PARSEC/Si5H12,PARSEC/benzene,0.57496,0.79096,0.51206
+all=0,PARSEC/SiH4,PARSEC/benzene,0.71805,0.87265,0.75312
+all=0,PARSEC/SiNa,PARSEC/benzene,0.69574,0.85581,0.70723
+all=0,Pothen/barth4,Pothen/barth,0.88498,0.96106,0.85912
+all=0,Pothen/onera_dual,Pothen/barth,0.55227,0.77839,0.46338
+all=0,Pothen/shuttle_eddy,Pothen/barth,0.91573,0.96038,0.80273
+all=0,Rajat/rajat08,Rajat/rajat,1.05011,0.99471,0.80989
+all=0,Rommes/M40PI_n1,Rommes/m,1.00000,1.00000,1.00000
+all=0,Rommes/S40PI_n,Rommes/m,1.00000,1.00000,1.00000
+all=0,Ronis/xenon1,Ronis/xenon,1.19061,1.02955,0.56813
+all=0,Rothberg/struct3,Rothberg/struct,0.97301,0.98970,0.91979
+all=0,Sandia/ASIC_100ks,Sandia/asic,0.59711,0.85157,0.51111
+all=0,Schenk_IBMNA/c-35,Schenk_IBMNA/c,0.82259,0.95179,0.85464
+all=0,TAMU_SmartGridCenter/ACTIVSg70K,TAMU_SmartGridCenter/activsg,0.92251,0.99204,0.95199
+all=0,TKK/cbuckle,Norris/fv,0.74151,0.89705,0.71920
+all=0,TKK/g3rmt3m3,Norris/fv,0.95256,0.99793,0.90882
+all=0,UTEP/Dubcova2,UTEP/dubcova,1.03255,1.01085,0.87802
+all=0,Um/2cubes_sphere,Um/2cubes,0.43055,0.66215,0.45971
+all=0,VDOL/dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,0.73724,0.89081,0.70025
+all=0,VDOL/freeFlyingRobot_5,VDOL/dynamicsoaringproblem,1.20658,1.07187,1.21502
+all=0,VDOL/lowThrust_7,VDOL/dynamicsoaringproblem,1.00000,1.00000,1.00000
+merge=0 per=0.75,AG-Monien/3elt,AG-Monien/3elt,0.74000,0.91146,0.82691
+merge=0 per=0.75,AG-Monien/L-9,AG-Monien/l,0.75413,0.88995,0.84241
+merge=0 per=0.75,AG-Monien/airfoil1,AG-Monien/airfoil,0.85803,0.94536,0.83661
+merge=0 per=0.75,AG-Monien/big_dual,AG-Monien/big,0.85008,0.95864,0.86182
+merge=0 per=0.75,AG-Monien/biplane-9,AG-Monien/biplane,0.93734,0.98009,0.82969
+merge=0 per=0.75,AG-Monien/brack2,AG-Monien/brack,0.58597,0.79724,0.68597
+merge=0 per=0.75,AG-Monien/diag,AG-Monien/diag,1.02819,1.01135,1.02872
+merge=0 per=0.75,AG-Monien/grid2_dual,AG-Monien/grid,0.81008,0.93005,0.87845
+merge=0 per=0.75,AG-Monien/shock-9,AG-Monien/shock,0.86275,0.95594,0.82084
+merge=0 per=0.75,AMD/G2_circuit,AMD/g,0.56301,0.77876,0.65663
+merge=0 per=0.75,Alemdar/Alemdar,Alemdar/alemdar,0.87441,0.95774,0.76094
+merge=0 per=0.75,Andrews/Andrews,Andrews/andrews,0.42354,0.63501,0.32256
+merge=0 per=0.75,Bai/pde2961,Bai/pde,0.92608,0.95981,0.86208
+merge=0 per=0.75,Bai/qc2534,Bai/pde,1.00000,1.00000,0.99199
+merge=0 per=0.75,Bai/rdb3200l,Bai/pde,0.75598,0.93700,0.87264
+merge=0 per=0.75,Bodendiek/CurlCurl_0,Bodendiek/curlcurl,0.67173,0.83030,0.62731
+merge=0 per=0.75,Boeing/bcsstk37,Boeing/bcsstk,1.24525,1.23498,1.24178
+merge=0 per=0.75,Botonakis/thermomech_TK,Botonakis/fem,0.75074,0.89118,0.77351
+merge=0 per=0.75,Brunetiere/thermal,Brunetiere/thermal,1.09728,1.09521,1.06993
+merge=0 per=0.75,Cannizzo/sts4098,Cannizzo/sts,0.95391,0.98768,0.91104
+merge=0 per=0.75,Cote/mplate,Cote/mplate,0.54201,0.75537,0.47587
+merge=0 per=0.75,Cunningham/k3plates,Cunningham/k,1.25437,1.27490,1.31028
+merge=0 per=0.75,Cunningham/qa8fm,Cunningham/k,0.62306,0.77298,0.57378
+merge=0 per=0.75,DNVS/crplat2,DNVS/crplat,1.86548,1.69514,1.41302
+merge=0 per=0.75,DNVS/trdheim,DNVS/crplat,3.06497,1.77945,3.92998
+merge=0 per=0.75,Dehghani/light_in_tissue,Dehghani/light,0.91868,1.00257,0.88541
+merge=0 per=0.75,FIDAP/ex11,FIDAP/ex,0.91376,1.03219,0.80398
+merge=0 per=0.75,Guettel/TEM27623,Guettel/tem,0.60900,0.79868,0.55669
+merge=0 per=0.75,HB/bcspwr10,Boeing/bcsstk,0.95048,0.98873,0.94384
+merge=0 per=0.75,HB/lshp2233,Boeing/bcsstk,0.91393,0.96983,0.91687
+merge=0 per=0.75,Hamm/bcircuit,Hamm/bcircuit,0.92209,0.98513,0.92765
+merge=0 per=0.75,JGD_SPG/EX3,JGD_SPG/ex,0.98345,0.99435,0.96789
+merge=0 per=0.75,JGD_Trefethen/Trefethen_2000,JGD_Trefethen/trefethen,0.87339,0.95511,0.85208
+merge=0 per=0.75,Lee/fem_filter,Botonakis/fem,0.53002,0.73961,0.46689
+merge=0 per=0.75,Marini/eurqsa,Marini/eurqsa,0.99832,1.00416,1.08496
+merge=0 per=0.75,MathWorks/Kuu,MathWorks/kuu,2.18329,1.59488,1.87518
+merge=0 per=0.75,MathWorks/Muu,MathWorks/kuu,1.30774,1.19332,1.07310
+merge=0 per=0.75,MaxPlanck/shallow_water2,MaxPlanck/shallow,0.88772,0.94564,0.80973
+merge=0 per=0.75,Mulvey/finan512,Mulvey/finan,0.23707,0.60710,0.08016
+merge=0 per=0.75,Norris/fv2,Norris/fv,1.00663,1.02145,0.86250
+merge=0 per=0.75,PARSEC/Si5H12,PARSEC/benzene,0.50199,0.72363,0.52136
+merge=0 per=0.75,PARSEC/SiH4,PARSEC/benzene,0.74010,0.87875,0.75234
+merge=0 per=0.75,PARSEC/SiNa,PARSEC/benzene,0.72707,0.86879,0.75341
+merge=0 per=0.75,Pothen/barth4,Pothen/barth,0.88145,0.95060,0.83058
+merge=0 per=0.75,Pothen/onera_dual,Pothen/barth,0.58145,0.76910,0.50038
+merge=0 per=0.75,Pothen/shuttle_eddy,Pothen/barth,0.92750,0.96856,0.78930
+merge=0 per=0.75,Rajat/rajat08,Rajat/rajat,0.85949,0.95109,0.78996
+merge=0 per=0.75,Rommes/M40PI_n1,Rommes/m,1.00000,1.00000,1.00000
+merge=0 per=0.75,Rommes/S40PI_n,Rommes/m,1.00000,1.00000,1.00000
+merge=0 per=0.75,Ronis/xenon1,Ronis/xenon,1.12007,0.99681,0.62002
+merge=0 per=0.75,Rothberg/struct3,Rothberg/struct,0.90285,0.98388,0.83725
+merge=0 per=0.75,Sandia/ASIC_100ks,Sandia/asic,0.43494,0.77374,0.48903
+merge=0 per=0.75,Schenk_IBMNA/c-35,Schenk_IBMNA/c,0.77477,0.92876,0.79955
+merge=0 per=0.75,TAMU_SmartGridCenter/ACTIVSg70K,TAMU_SmartGridCenter/activsg,0.88291,0.98003,0.84813
+merge=0 per=0.75,TKK/cbuckle,Norris/fv,0.70324,0.93632,0.73106
+merge=0 per=0.75,TKK/g3rmt3m3,Norris/fv,1.07492,1.15784,1.03155
+merge=0 per=0.75,UTEP/Dubcova2,UTEP/dubcova,0.75768,0.90477,0.85034
+merge=0 per=0.75,Um/2cubes_sphere,Um/2cubes,0.45782,0.67145,0.49475
+merge=0 per=0.75,VDOL/dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,0.75057,0.89452,0.76848
+merge=0 per=0.75,VDOL/freeFlyingRobot_5,VDOL/dynamicsoaringproblem,1.16924,1.06091,1.18078
+merge=0 per=0.75,VDOL/lowThrust_7,VDOL/dynamicsoaringproblem,0.99647,0.99842,0.99744
+merge=0 all=0,AG-Monien/3elt,AG-Monien/3elt,0.72767,0.92197,0.81815
+merge=0 all=0,AG-Monien/L-9,AG-Monien/l,0.72541,0.89500,0.87498
+merge=0 all=0,AG-Monien/airfoil1,AG-Monien/airfoil,0.86245,0.96107,0.84135
+merge=0 all=0,AG-Monien/big_dual,AG-Monien/big,0.87886,0.98072,0.90423
+merge=0 all=0,AG-Monien/biplane-9,AG-Monien/biplane,0.97900,1.00408,0.88156
+merge=0 all=0,AG-Monien/brack2,AG-Monien/brack,0.67330,0.85228,0.71484
+merge=0 all=0,AG-Monien/diag,AG-Monien/diag,1.01792,1.00832,1.04092
+merge=0 all=0,AG-Monien/grid2_dual,AG-Monien/grid,0.80530,0.95017,0.93224
+merge=0 all=0,AG-Monien/shock-9,AG-Monien/shock,0.83689,0.96403,0.84432
+merge=0 all=0,AMD/G2_circuit,AMD/g,0.59931,0.81598,0.64972
+merge=0 all=0,Alemdar/Alemdar,Alemdar/alemdar,0.84219,0.93815,0.73694
+merge=0 all=0,Andrews/Andrews,Andrews/andrews,0.42644,0.65074,0.32874
+merge=0 all=0,Bai/pde2961,Bai/pde,0.89149,0.97265,0.92383
+merge=0 all=0,Bai/qc2534,Bai/pde,1.00000,1.00000,1.00429
+merge=0 all=0,Bai/rdb3200l,Bai/pde,1.09533,1.11946,0.92361
+merge=0 all=0,Bodendiek/CurlCurl_0,Bodendiek/curlcurl,0.63801,0.84394,0.63313
+merge=0 all=0,Boeing/bcsstk37,Boeing/bcsstk,1.41208,1.32784,1.35308
+merge=0 all=0,Botonakis/thermomech_TK,Botonakis/fem,0.77437,0.91295,0.82488
+merge=0 all=0,Brunetiere/thermal,Brunetiere/thermal,1.57290,1.26402,1.12320
+merge=0 all=0,Cannizzo/sts4098,Cannizzo/sts,1.06318,1.03247,0.95237
+merge=0 all=0,Cote/mplate,Cote/mplate,0.62508,0.83416,0.52903
+merge=0 all=0,Cunningham/k3plates,Cunningham/k,1.59419,1.44320,1.64080
+merge=0 all=0,Cunningham/qa8fm,Cunningham/k,0.75346,0.84684,0.56950
+merge=0 all=0,DNVS/crplat2,DNVS/crplat,2.39438,1.98881,2.42371
+merge=0 all=0,DNVS/trdheim,DNVS/crplat,4.99731,2.25351,7.50983
+merge=0 all=0,Dehghani/light_in_tissue,Dehghani/light,0.97909,1.03811,0.88211
+merge=0 all=0,FIDAP/ex11,FIDAP/ex,1.01089,1.08516,0.95497
+merge=0 all=0,Guettel/TEM27623,Guettel/tem,0.61916,0.81453,0.54335
+merge=0 all=0,HB/bcspwr10,Boeing/bcsstk,0.98781,0.99903,0.96862
+merge=0 all=0,HB/lshp2233,Boeing/bcsstk,0.94442,0.99423,0.91427
+merge=0 all=0,Hamm/bcircuit,Hamm/bcircuit,0.96302,0.99053,0.99284
+merge=0 all=0,JGD_SPG/EX3,JGD_SPG/ex,0.94772,0.98255,0.94894
+merge=0 all=0,JGD_Trefethen/Trefethen_2000,JGD_Trefethen/trefethen,0.87163,0.95562,0.84337
+merge=0 all=0,Lee/fem_filter,Botonakis/fem,0.47391,0.71542,0.46847
+merge=0 all=0,Marini/eurqsa,Marini/eurqsa,1.09502,1.02991,1.09119
+merge=0 all=0,MathWorks/Kuu,MathWorks/kuu,2.90112,1.85657,2.43991
+merge=0 all=0,MathWorks/Muu,MathWorks/kuu,1.48129,1.27478,1.22017
+merge=0 all=0,MaxPlanck/shallow_water2,MaxPlanck/shallow,0.86517,0.96257,0.84831
+merge=0 all=0,Mulvey/finan512,Mulvey/finan,0.56110,0.80375,0.09120
+merge=0 all=0,Norris/fv2,Norris/fv,0.86580,0.96403,0.90043
+merge=0 all=0,PARSEC/Si5H12,PARSEC/benzene,0.57496,0.79096,0.51206
+merge=0 all=0,PARSEC/SiH4,PARSEC/benzene,0.71805,0.87265,0.75312
+merge=0 all=0,PARSEC/SiNa,PARSEC/benzene,0.69574,0.85581,0.70723
+merge=0 all=0,Pothen/barth4,Pothen/barth,0.88498,0.96106,0.85912
+merge=0 all=0,Pothen/onera_dual,Pothen/barth,0.55227,0.77839,0.46338
+merge=0 all=0,Pothen/shuttle_eddy,Pothen/barth,0.90270,0.95682,0.80136
+merge=0 all=0,Rajat/rajat08,Rajat/rajat,1.05011,0.99471,0.80989
+merge=0 all=0,Rommes/M40PI_n1,Rommes/m,1.00000,1.00000,1.00000
+merge=0 all=0,Rommes/S40PI_n,Rommes/m,1.00000,1.00000,1.00000
+merge=0 all=0,Ronis/xenon1,Ronis/xenon,1.12051,1.01565,0.60594
+merge=0 all=0,Rothberg/struct3,Rothberg/struct,0.99088,1.04731,0.89072
+merge=0 all=0,Sandia/ASIC_100ks,Sandia/asic,0.56972,0.84169,0.53776
+merge=0 all=0,Schenk_IBMNA/c-35,Schenk_IBMNA/c,0.82259,0.95179,0.85464
+merge=0 all=0,TAMU_SmartGridCenter/ACTIVSg70K,TAMU_SmartGridCenter/activsg,0.92251,0.99204,0.95249
+merge=0 all=0,TKK/cbuckle,Norris/fv,1.01794,1.14741,0.98739
+merge=0 all=0,TKK/g3rmt3m3,Norris/fv,1.17913,1.22402,1.15033
+merge=0 all=0,UTEP/Dubcova2,UTEP/dubcova,1.03255,1.01085,0.87802
+merge=0 all=0,Um/2cubes_sphere,Um/2cubes,0.43055,0.66215,0.45971
+merge=0 all=0,VDOL/dynamicSoaringProblem_3,VDOL/dynamicsoaringproblem,0.73724,0.89081,0.70025
+merge=0 all=0,VDOL/freeFlyingRobot_5,VDOL/dynamicsoaringproblem,1.20658,1.07187,1.21502
+merge=0 all=0,VDOL/lowThrust_7,VDOL/dynamicsoaringproblem,1.00000,1.00000,1.00000

@@ -1,0 +1,8 @@
+# What each ingredient of merged-fill contributes, starting from the known rule
+# (approximate minimum mean fill, Rothberg & Eisenstat 1998).
+merge=0 all=0 per=1
+merge=1 all=0 per=1
+merge=1 all=1 per=1
+merge=1 all=1 per=0.75
+merge=0 all=1 per=0.75
+merge=1 all=0 per=0.75

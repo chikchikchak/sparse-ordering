@@ -1,0 +1,14 @@
+[package]
+name = "dissect-v1"
+version = "0.1.0"
+edition = "2024"
+description = "The first version of dissect, frozen, to time newer ones against"
+publish = false
+
+[lib]
+test = false
+doctest = false
+
+[dependencies]
+ordbench = { path = "../.." }
+rayon = "1"

@@ -1,0 +1,35 @@
+faer sparse Cholesky, 1 thread(s), 61 matrices
+Relative to AMD, lower is better; total = order + analyse + factorise + solve
+
+all (61 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00        36.85s
+merged-fill            0.78       0.86        0.82..0.90    0.95        0.90..1.00    1.32        22.30s
+dissect                0.64       0.74        0.65..0.83    1.16        0.98..1.35    2.38        11.57s
+metis                  0.72       0.87        0.74..0.98    2.28        1.77..2.88    7.78        17.79s
+
+small: AMD work below 1e8 (33 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00         0.34s
+merged-fill            0.91       0.95        0.92..0.98    1.07        1.04..1.09    1.32         0.36s
+dissect                0.89       0.93        0.88..0.96    1.56        1.45..1.68    2.38         0.55s
+metis                  1.03       1.07        1.00..1.14    3.42        2.94..4.01    7.78         1.31s
+
+medium (18 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00         1.63s
+merged-fill            0.69       0.83        0.77..0.88    0.91        0.87..0.95    1.05         1.47s
+dissect                0.58       0.77        0.71..0.83    1.14        1.04..1.27    1.88         1.95s
+metis                  0.62       0.95        0.85..1.06    2.20        1.74..2.81    5.49         4.26s
+
+large: above 5e9 (10 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00        34.88s
+merged-fill            0.58       0.67        0.57..0.74    0.71        0.60..0.80    0.88        20.48s
+dissect                0.26       0.34        0.22..0.45    0.45        0.30..0.68    1.08         9.08s
+metis                  0.28       0.36        0.24..0.52    0.65        0.40..1.19    2.55        12.22s
+
+
+real	3m48.436s
+user	0m0.015s
+sys	0m0.015s

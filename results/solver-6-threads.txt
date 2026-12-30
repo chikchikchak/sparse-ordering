@@ -1,0 +1,35 @@
+faer sparse Cholesky, 6 thread(s), 61 matrices
+Relative to AMD, lower is better; total = order + analyse + factorise + solve
+
+all (61 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00        17.55s
+merged-fill            0.78       0.90        0.86..0.93    0.98        0.94..1.02    1.35        12.49s
+mumps-fill-merged      0.79       0.91        0.87..0.94    0.99        0.95..1.03    1.30        12.85s
+feral-amf              0.86       0.95        0.89..1.03    0.99        0.95..1.04    1.76        13.39s
+metis                  0.72       0.96        0.86..1.04    2.36        1.94..2.86    7.92        16.60s
+
+small: AMD work below 1e8 (33 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00         0.40s
+merged-fill            0.91       0.94        0.91..0.97    1.06        1.03..1.09    1.35         0.42s
+mumps-fill-merged      0.90       0.94        0.91..0.97    1.06        1.03..1.09    1.30         0.42s
+feral-amf              1.03       1.01        0.93..1.13    1.04        0.99..1.10    1.76         0.41s
+metis                  1.03       1.05        0.99..1.10    3.37        2.88..3.98    7.92         1.43s
+
+medium (18 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00         2.29s
+merged-fill            0.69       0.91        0.84..0.96    0.96        0.91..1.01    1.17         2.17s
+mumps-fill-merged      0.71       0.93        0.85..0.99    0.97        0.92..1.02    1.13         2.20s
+feral-amf              0.74       0.93        0.87..0.98    0.98        0.92..1.04    1.25         2.21s
+metis                  0.62       1.07        0.99..1.15    2.03        1.71..2.42    3.92         5.25s
+
+large: above 5e9 (10 matrices)
+                       work  factorise               95%   total               95%   worst sum of totals
+amd                    1.00       1.00        1.00..1.00    1.00        1.00..1.00    1.00        14.87s
+merged-fill            0.58       0.76        0.67..0.84    0.81        0.71..0.89    1.04         9.91s
+mumps-fill-merged      0.61       0.78        0.69..0.87    0.83        0.74..0.90    1.07        10.23s
+feral-amf              0.62       0.81        0.70..0.91    0.86        0.74..0.95    1.11        10.77s
+metis                  0.28       0.58        0.42..0.77    0.97        0.69..1.48    2.05         9.92s
+

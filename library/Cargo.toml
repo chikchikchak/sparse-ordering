@@ -1,0 +1,23 @@
+[package]
+name = "sparse-ordering"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Fill-reducing orderings for sparse symmetric matrices: AMD, minimum fill and nested dissection"
+keywords = ["sparse", "matrix", "ordering", "cholesky", "amd"]
+categories = ["mathematics", "science"]
+readme = "README.md"
+license = "MIT AND BSD-3-Clause" # BSD-3-Clause for src/min_degree.rs, see README.md
+publish = false # remove this line to allow `cargo publish`
+
+[features]
+default = ["rayon"]
+# `Method::order_parallel` uses rayon's threads. Without this it runs on one.
+rayon = ["dep:rayon"]
+
+[dependencies]
+rayon = { version = "1", optional = true }
+
+[dev-dependencies]
+amd = "0.2.2" # line-by-line port of SuiteSparse AMD, to compare with
+faer = { version = "0.24", default-features = false, features = ["std", "sparse-linalg"] }
