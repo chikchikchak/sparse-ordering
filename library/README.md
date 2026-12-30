@@ -62,7 +62,8 @@ and `dissect::Settings`.
 None of the methods is new. `Amd` follows SuiteSparse AMD (Amestoy, Davis and Duff);
 `MinimumFill` is close to the rule in MUMPS; `Dissection` combines methods from METIS,
 Scotch and the literature. How they compare, and the sources, are in the README of the
-benchmark that this crate was developed with, one directory up.
+[repository](https://github.com/chikchikchak/sparse-ordering), which also holds the
+benchmark that this crate was developed with.
 
 ## License
 

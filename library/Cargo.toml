@@ -8,7 +8,7 @@ keywords = ["sparse", "matrix", "ordering", "cholesky", "amd"]
 categories = ["mathematics", "science"]
 readme = "README.md"
 license = "MIT AND BSD-3-Clause" # BSD-3-Clause for src/min_degree.rs, see README.md
-publish = false # remove this line to allow `cargo publish`
+repository = "https://github.com/chikchikchak/sparse-ordering"
 
 [features]
 default = ["rayon"]
